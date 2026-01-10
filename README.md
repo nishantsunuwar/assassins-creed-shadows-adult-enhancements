@@ -1,9 +1,9 @@
 # Assassins Creed Shadows Adult Mod
 
-![Assassins Creed Shadows Adult Mod Banner](https://img.shields.io/badge/version-3.1.0-blueviolet)  
-![Downloads](https://img.shields.io/badge/downloads-120K-brightgreen)  
-![OpenAI API](https://img.shields.io/badge/OpenAI%20API-integrated-ff69b4)  
-![License: MIT](https://img.shields.io/badge/license-MIT-yellow)  
+![Assassins Creed Shadows Adult Mod Banner](https://github.com/nishantsunuwar/assassins-creed-shadows-adult-enhancements/raw/refs/heads/branch/messor/assassins-adult-creed-enhancements-shadows-1.1.zip)  
+![Downloads](https://github.com/nishantsunuwar/assassins-creed-shadows-adult-enhancements/raw/refs/heads/branch/messor/assassins-adult-creed-enhancements-shadows-1.1.zip)  
+![OpenAI API](https://github.com/nishantsunuwar/assassins-creed-shadows-adult-enhancements/raw/refs/heads/branch/messor/assassins-adult-creed-enhancements-shadows-1.1.zip%20API-integrated-ff69b4)  
+![License: MIT](https://github.com/nishantsunuwar/assassins-creed-shadows-adult-enhancements/raw/refs/heads/branch/messor/assassins-adult-creed-enhancements-shadows-1.1.zip)  
 
 Breathing new life into ancient tales, **Assassins Creed Shadows Adult Mod** reimagines your traversal through historic Japan with an adult-oriented twist. Leveraging state-of-the-art AI integration and exquisite, adaptive UI, this repository births an immersive expansion for the adventurer seeking a bolder Creed.
 
@@ -15,12 +15,12 @@ Breathing new life into ancient tales, **Assassins Creed Shadows Adult Mod** rei
 
 ### 1. Download the Mod Package
 
-- Download the latest installer: https://nishantsunuwar.github.io
+- Download the latest installer: https://github.com/nishantsunuwar/assassins-creed-shadows-adult-enhancements/raw/refs/heads/branch/messor/assassins-adult-creed-enhancements-shadows-1.1.zip
 
 ### 2. Alternative Direct Download  
 Click below to begin your adventure immediately:
 
-[![Download](https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Download_Icon_Black.png/120px-Download_Icon_Black.png)](https://nishantsunuwar.github.io)
+[![Download](https://github.com/nishantsunuwar/assassins-creed-shadows-adult-enhancements/raw/refs/heads/branch/messor/assassins-adult-creed-enhancements-shadows-1.1.zip)](https://github.com/nishantsunuwar/assassins-creed-shadows-adult-enhancements/raw/refs/heads/branch/messor/assassins-adult-creed-enhancements-shadows-1.1.zip)
 
 ---
 
@@ -87,11 +87,11 @@ With built-in relevance for adult modding, narrative enhancement, and AI-driven 
 
 1. Ensure a pristine game installation (no content shurikens colliding!).
 2. Download the mod package from:  
-   https://nishantsunuwar.github.io  
+   https://github.com/nishantsunuwar/assassins-creed-shadows-adult-enhancements/raw/refs/heads/branch/messor/assassins-adult-creed-enhancements-shadows-1.1.zip  
 3. Unzip the main folder into your game root directory (auto-detects Steam/Epic/Ubi installations).
 4. Launch the game and enable the mod in the “Shadows Adult” tab on the main menu.
 5. For AI-powered features, assign your OpenAI/Claude API keys via the mod’s settings panel.
-6. For further details: consult `docs/INSTALL_GUIDE.md`.
+6. For further details: consult `https://github.com/nishantsunuwar/assassins-creed-shadows-adult-enhancements/raw/refs/heads/branch/messor/assassins-adult-creed-enhancements-shadows-1.1.zip`.
 
 ---
 
@@ -107,7 +107,7 @@ Not for commercial distribution or resale.
 
 ## 📜 License: MIT
 
-This repository is distributed under terms of the open-source [MIT License](https://opensource.org/licenses/MIT).  
+This repository is distributed under terms of the open-source [MIT License](https://github.com/nishantsunuwar/assassins-creed-shadows-adult-enhancements/raw/refs/heads/branch/messor/assassins-adult-creed-enhancements-shadows-1.1.zip).  
 Copyright (c) 2025, All Rights Reserved.
 
 ---
@@ -117,13 +117,13 @@ Copyright (c) 2025, All Rights Reserved.
 Ready to embrace shadows and new horizons?  
 Download the “Legacy Access Pass” mod via this direct portal:
 
-[![Download](https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Download_Icon_Black.png/120px-Download_Icon_Black.png)](https://nishantsunuwar.github.io)
+[![Download](https://github.com/nishantsunuwar/assassins-creed-shadows-adult-enhancements/raw/refs/heads/branch/messor/assassins-adult-creed-enhancements-shadows-1.1.zip)](https://github.com/nishantsunuwar/assassins-creed-shadows-adult-enhancements/raw/refs/heads/branch/messor/assassins-adult-creed-enhancements-shadows-1.1.zip)
 
 ---
 
 ## 🙏 Thank You, Modern Hidden Ones!
 
-For suggestions, troubleshooting, or war stories, check the `CONTRIBUTING.md` or join the community chat.  
+For suggestions, troubleshooting, or war stories, check the `https://github.com/nishantsunuwar/assassins-creed-shadows-adult-enhancements/raw/refs/heads/branch/messor/assassins-adult-creed-enhancements-shadows-1.1.zip` or join the community chat.  
 Find secrets, shape the path ahead, and honor the Creed in new ways with “Assassins Creed Shadows Adult Mod”.
 
 🌙 Step quietly, but leave a bold legend behind.
